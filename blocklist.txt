@@ -1,5 +1,5 @@
 # Title: Add2PiHole Blocklist
-# Updated: 2026-09-11
+# Updated: 2026-12-06
 # Homepage: https://github.com/abdelazizelm/pihole-blocklist
 # Format: domain-only (one domain per line)
 # Managed by the Add2PiHole Chrome extension
@@ -10,6 +10,7 @@ d-geoservices.eu
 deezer.com
 dhikisquad.azurewebsites.net
 es.erome.com
+facebook.com
 fr.ok.xxx
 fr.xgroovy.com
 fra.xhamster.com
